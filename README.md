@@ -278,6 +278,7 @@ A curated list of awesome robot descriptions in URDF, Xacro or MJCF formats.
 
 ## Related Awesome Lists
 
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Bilingual robotics hardware, software, model, dataset, and benchmark resource guide.
 - [Awesome Open Source Robots](https://github.com/stephane-caron/awesome-open-source-robots)
 - [Awesome URDF](https://github.com/ami-iit/awesome-urdf)
 
