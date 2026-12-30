@@ -249,6 +249,8 @@ A curated list of awesome robot descriptions in URDF, Xacro or MJCF formats.
 |------|-------|---------|---------|---------|----------|------------|
 | Boxer | Clearpath Robotics | [Xacro](https://github.com/boxer-cpr/boxer/tree/noetic-devel/boxer_description) | BSD-3-Clause | ✔️ | ✔️ | ✔️ |
 | Dingo | Clearpath Robotics | [Xacro](https://github.com/dingo-cpr/dingo/tree/melodic-devel/dingo_description) | BSD-3-Clause | ✔️ | ✔️ | ✔️ |
+| DT-01 Pro | [HUILAN ROBOT](https://huilanrobotics.com/) | [URDF](https://github.com/huilanrobotics/huilan-urdf-models/blob/main/src/dt_01_pro_urdf/urdf/dt_01_pro_urdf.urdf) | [MIT](https://github.com/huilanrobotics/huilan-urdf-models/blob/356028a5ef4d1927ca403480afd12a0f0b9812ba/LICENSE) | ✔️ | ✔️ | ✔️ |
+| HT-01 Mini | [HUILAN ROBOT](https://huilanrobotics.com/) | [URDF](https://github.com/huilanrobotics/huilan-urdf-models/blob/main/src/ht_01_mini_urdf/urdf/ht_01_mini_urdf.urdf) | [MIT](https://github.com/huilanrobotics/huilan-urdf-models/blob/356028a5ef4d1927ca403480afd12a0f0b9812ba/LICENSE) | ✔️ | ✔️ | ✔️ |
 | Husky | Clearpath Robotics | [Xacro](https://github.com/husky/husky/tree/noetic-devel/husky_description) | BSD-3-Clause | ✔️ | ✔️ | ✔️ |
 | Jackal | Clearpath Robotics | [Xacro](https://github.com/jackal/jackal/tree/noetic-devel/jackal_description) | BSD-3-Clause | ✔️ | ✔️ | ✔️ |
 | RB-ROBOUT | Robotnik Automation | [Xacro](https://github.com/RobotnikAutomation/robotnik_description/blob/jazzy-devel/robots/rbrobout/rbrobout.urdf.xacro) | BSD-3-Clause | ✔️ | ✔️ | ✔️ |
